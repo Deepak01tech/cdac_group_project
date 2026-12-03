@@ -1,0 +1,65 @@
+# ===== Node.js =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.yarn/cache/
+.yarn/unplugged/
+.pnp.*
+.eslintcache
+.node_repl_history
+*.tgz
+
+# Build output
+dist/
+build/
+out/
+.next/
+.nuxt/
+coverage/
+
+# ===== Java / Maven =====
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Compiled files
+*.class
+*.log
+
+# Packaged files
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+!.mvn/wrapper/maven-wrapper.jar
+
+# ===== Environment / secrets =====
+.env
+.env.local
+.env.*.local
+
+# ===== IDEs =====
+.idea/
+*.iml
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+nbproject/
+.factorypath
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
